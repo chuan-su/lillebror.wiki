@@ -1,6 +1,6 @@
 # To Do
 
-### Create `note` model
+### ~~Create note model~~
     
     {
         id: objectId
@@ -14,17 +14,17 @@
     
 ### Create / Update `note` in elasticsearch store
   
-  - [ ] index `note` to elasticseach store on `note` create in mongodb
-  - [ ] update `note` in elasticsearch store on `note` update in mongodb
-  - [ ] delete `note` from elasticsearch store on `note` delete in mongodb
+  - [x] index `note` to elasticseach store on `note` create in mongodb
+  - [x] update `note` in elasticsearch store on `note` update in mongodb
+  - [x] delete `note` from elasticsearch store on `note` delete in mongodb
   
 ### Implement REST API
 
   - [ ] GET /api/notes
-  - [ ] POST /api/notes
-  - [ ] UPDATE /api/notes/`{note_id}`
-  - [ ] DELETE /api/notes/`{note_id}`
+  - [x] POST /api/notes
+  - [x] UPDATE /api/notes/`{note_id}`
+  - [x] DELETE /api/notes/`{note_id}`
   - [ ] GET /api/notes/`{note_id}`
-  - [ ] GET /api/notes/_search
+  - [x] GET /api/notes/_search
     
 ### Frontend, AngularJS
